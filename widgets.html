@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Profit First Sprint | Ledgerline (fictional)</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1 class="hero">Pay yourself first, every month, starting this month</h1>
+<p>The Profit First Sprint is a free 5-day email course for freelancers who end each month wondering where the money went.</p>
+<form action="https://ledgerline.example.com/sprint/join" method="post"><input type="email" placeholder="Your email" aria-label="Your email"> <button class="btn" type="submit">Start the free sprint</button></form>
+<h3>The five days</h3><p>Day 1 sets up your accounts. Day 2 picks your percentages. Days 3 to 5 automate the transfers.</p>
+<details><summary>See the full day-by-day agenda</summary><p>COLLAPSED-AGENDA: Day 4 covers the quarterly tax reserve and Day 5 covers the owner's bonus account.</p></details>
+<div class="spacer"></div>
+<section id="lazy"><p>Loading…</p></section>
+<a class="btn" href="https://ledgerline.example.com/sprint/join">Start the free sprint</a>
+<footer>Ledgerline is a fictional company used for software testing. <a href="index.html">Test pages</a></footer>
+</main>
+<script>
+// Simulated chat widget: a request every 400 ms forever, so the page never goes network-idle.
+setInterval(function () { fetch('ping.txt?t=' + Date.now(), { cache: 'no-store' }).catch(function () {}); }, 400);
+// Lazy copy: only appears once the section scrolls into view.
+new IntersectionObserver(function (entries, obs) {
+  if (!entries[0].isIntersecting) return;
+  document.getElementById('lazy').innerHTML = '<h3>LAZY-LOADED: What freelancers say</h3><p>"After the sprint I paid myself on the 1st for the first time in two years." Sam, designer (fictional)</p>';
+  obs.disconnect();
+}).observe(document.getElementById('lazy'));
+</script>
+</body></html>
